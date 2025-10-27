@@ -135,7 +135,14 @@ export default function ChatWindow(): JSX.Element {
   const messages = chats[active] || [];
 
   return (
-    <Box sx={{ width: 1185, height: 680, display: "flex", flexDirection: "column" }}>
+    <Box
+      sx={{
+        width: 1185,
+        height: 680,
+        display: "flex",
+        flexDirection: "column",
+      }}
+    >
       {/* HEADER */}
       <Box
         sx={{
@@ -173,7 +180,9 @@ export default function ChatWindow(): JSX.Element {
         }}
       >
         {isDragging ? (
-          <div style={{ fontSize: 14, color: "#333" }}>Release to attach files</div>
+          <div style={{ fontSize: 14, color: "#333" }}>
+            Release to attach files
+          </div>
         ) : (
           <Box
             sx={{
@@ -189,7 +198,13 @@ export default function ChatWindow(): JSX.Element {
         )}
 
         {/* ATTACH ICONS */}
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+          }}
+        >
           <div style={{ position: "relative" }}>
             <IconButton size="small" onClick={() => setShowDropdown((s) => !s)}>
               <AttachFileIcon color="primary" />
@@ -245,7 +260,10 @@ export default function ChatWindow(): JSX.Element {
                         py: 0.3,
                       }}
                     >
-                      <Typography variant="body2" sx={{ color: "primary.main", fontWeight: 500 }}>
+                      <Typography
+                        variant="body2"
+                        sx={{ color: "primary.main", fontWeight: 500 }}
+                      >
                         Add
                       </Typography>
                       <AddIcon sx={{ fontSize: 16, color: "primary.main" }} />
@@ -254,7 +272,9 @@ export default function ChatWindow(): JSX.Element {
                 </Box>
 
                 {filesForChat.length === 0 ? (
-                  <div style={{ fontSize: 13, color: "#666" }}>No files attached</div>
+                  <div style={{ fontSize: 13, color: "#666" }}>
+                    No files attached
+                  </div>
                 ) : (
                   <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                     {filesForChat.map((f) => (
@@ -296,14 +316,22 @@ export default function ChatWindow(): JSX.Element {
                               }
                             }}
                             title="Download file"
-                            style={{ border: "none", background: "transparent", cursor: "pointer" }}
+                            style={{
+                              border: "none",
+                              background: "transparent",
+                              cursor: "pointer",
+                            }}
                           >
                             ⬇️
                           </button>
                           <button
                             onClick={() => removeFile(f.id)}
                             title="Remove file"
-                            style={{ border: "none", background: "transparent", cursor: "pointer" }}
+                            style={{
+                              border: "none",
+                              background: "transparent",
+                              cursor: "pointer",
+                            }}
                           >
                             <RemoveIcon fontSize="small" />
                           </button>

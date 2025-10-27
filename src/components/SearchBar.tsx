@@ -1,5 +1,13 @@
 import React, { useEffect, useState } from "react";
-import { Box, InputBase, Typography, Paper, Modal, IconButton, Card } from "@mui/material";
+import {
+  Box,
+  InputBase,
+  Typography,
+  Paper,
+  Modal,
+  IconButton,
+  Card,
+} from "@mui/material";
 import SearchIcon from "@mui/icons-material/Search";
 import { useChatStore } from "../store/chatStore";
 
@@ -21,13 +29,13 @@ const SearchBar: React.FC = () => {
       });
       setFilteredChats(result);
     } else {
-      setFilteredChats(chats); 
+      setFilteredChats(chats);
     }
   }, [query, chats]);
 
   const handleChatClick = (chatTitle: string) => {
     setActiveChat(chatTitle);
-    setOpen(false); 
+    setOpen(false);
   };
 
   return (
@@ -75,7 +83,6 @@ const SearchBar: React.FC = () => {
             overflowY: "auto",
           }}
         >
-          
           <Box
             sx={{
               display: "flex",
@@ -104,8 +111,7 @@ const SearchBar: React.FC = () => {
             </Typography>
           ) : (
             Object.keys(filteredChats).map((chatTitle) => (
-             
-               <Paper 
+              <Paper
                 key={chatTitle}
                 onClick={() => handleChatClick(chatTitle)}
                 sx={{
@@ -116,8 +122,8 @@ const SearchBar: React.FC = () => {
                   "&:hover": { backgroundColor: "#eef3ff" },
                 }}
               >
-                <Typography sx={{ fontSize: 14}}>{chatTitle}</Typography>
-               </Paper> 
+                <Typography sx={{ fontSize: 14 }}>{chatTitle}</Typography>
+              </Paper>
             ))
           )}
         </Box>
@@ -126,4 +132,4 @@ const SearchBar: React.FC = () => {
   );
 };
 
-export default SearchBar;  
+export default SearchBar;

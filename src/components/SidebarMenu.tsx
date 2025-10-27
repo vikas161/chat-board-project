@@ -13,13 +13,35 @@ import PublicIcon from "@mui/icons-material/Public";
 import { useMenuStore } from "../store/menuStore";
 import { useNavigate } from "react-router-dom";
 
-
-
 const menuItems = [
-  { key: "home", label: "Home", icon: <ChatBubbleIcon />, shortcut: "⌘ H", path: "/" },
-  { key: "library", label: "Library", icon: <FolderIcon />, shortcut: "⌘ T", path: "/library" },
-  { key: "history", label: "History", icon: <HistoryIcon />, shortcut: "⌘ G", path: "/history" },
-  { key: "explore", label: "Explore", icon: <PublicIcon />, shortcut: "⌘ L", path: "/explore" },
+  {
+    key: "home",
+    label: "Home",
+    icon: <ChatBubbleIcon />,
+    shortcut: "⌘ H",
+    path: "/",
+  },
+  {
+    key: "library",
+    label: "Library",
+    icon: <FolderIcon />,
+    shortcut: "⌘ T",
+    path: "/library",
+  },
+  {
+    key: "history",
+    label: "History",
+    icon: <HistoryIcon />,
+    shortcut: "⌘ G",
+    path: "/history",
+  },
+  {
+    key: "explore",
+    label: "Explore",
+    icon: <PublicIcon />,
+    shortcut: "⌘ L",
+    path: "/explore",
+  },
 ];
 
 export default function SidebarMenu() {
@@ -44,8 +66,7 @@ export default function SidebarMenu() {
               mb: 1,
               backgroundColor: active === item.key ? "#eef4ff" : "transparent",
               "&:hover": {
-                backgroundColor:
-                  active === item.key ? "#e4edff" : "#f5f5f5",
+                backgroundColor: active === item.key ? "#e4edff" : "#f5f5f5",
               },
             }}
           >

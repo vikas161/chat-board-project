@@ -12,7 +12,7 @@ Follow the steps below to set up and run **ChatBoard** on your local machine.
 
 Make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/) (v16 or later recommended)  
+- [Node.js](https://nodejs.org/) (v16 or later recommended)
 - [npm](https://www.npmjs.com/) (comes with Node.js)
 
 ---
@@ -50,12 +50,12 @@ The app should now be running at:
 
 ### 🧰 Scripts
 
-| Command          | Description                        |
-|------------------|------------------------------------|
-| `npm install`    | Installs all dependencies           |
-| `npm run dev`    | Starts the development server       |
-| `npm run build`  | Builds the app for production       |
-| `npm run preview`| Previews the production build       |
+| Command           | Description                   |
+| ----------------- | ----------------------------- |
+| `npm install`     | Installs all dependencies     |
+| `npm run dev`     | Starts the development server |
+| `npm run build`   | Builds the app for production |
+| `npm run preview` | Previews the production build |
 
 ---
 
